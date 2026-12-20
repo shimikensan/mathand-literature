@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bé Vui Học Lớp 1 — Toán &amp; Tiếng Việt (1.000 Bộ Đề Tương Tác)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Thanh điều hướng sáng sủa cố định trên cùng -->
+  <header class="top-header">
+    <div class="header-inner">
+      <button class="brand-btn" onclick="KidApp.goHome()" aria-label="Về trang chủ">
+        <div class="brand-logo">🎒</div>
+        <div>
+          <div class="brand-title">Bé Vui Học Lớp 1</div>
+          <div class="brand-sub">Toán &amp; Tiếng Việt • 1.000 Bộ Đề Trực Quan</div>
+        </div>
+      </button>
+
+      <nav class="main-nav" aria-label="Điều hướng môn học">
+        <button id="nav-home" class="nav-pill active-home" onclick="KidApp.goHome()">🏠 Trang chủ</button>
+        <button id="nav-math" class="nav-pill" onclick="KidApp.openSubject('math', 'learn')">🧮 Môn Toán (500 đề)</button>
+        <button id="nav-viet" class="nav-pill" onclick="KidApp.openSubject('viet', 'learn')">📚 Tiếng Việt (500 đề)</button>
+      </nav>
+
+      <div class="header-stats">
+        <div class="stat-chip" title="Tổng số sao thưởng bé đã đạt được">
+          ⭐ <span id="header-stars">0</span> Sao
+        </div>
+        <button id="header-student" class="student-badge" onclick="KidApp.openProfileModal()" title="Bấm để đổi tên & hình đại diện của bé">
+          🐰 Bé Chăm Ngoan
+        </button>
+        <button id="sound-toggle-btn" class="sound-toggle" onclick="KidApp.toggleSound()" title="Bật/tắt âm thanh">
+          🔊
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Vùng hiển thị chính -->
+  <main id="app-root" class="app-container"></main>
+
+  <!-- Các mô-đun dữ liệu & điều khiển (chạy trực tiếp không cần cài đặt server) -->
+  <script src="js/audio.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/data-math.js"></script>
+  <script src="js/data-vietnamese.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
